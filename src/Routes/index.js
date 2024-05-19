@@ -6,6 +6,10 @@ import LayoutUser from "../Component/Layout/LayoutUser/index.js";
 import Login from "../pages/Login/index.js";
 import KhoaLopMon from "../pages/KhoaLopMon/index.js";
 import MonhocWithKhoa from "../pages/MonhocWithKhoa/index.js";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 const publicRoutes = [
     { path:routespath.admin.home, component:Danhsach },
